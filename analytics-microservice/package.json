@@ -1,0 +1,19 @@
+{
+  "name": "analytics-microservice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "dev": "node src/server.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "dependencies": {
+    "dotenv": "^17.2.3",
+    "express": "^5.2.1",
+    "ioredis": "^5.8.2",
+    "kafkajs": "^2.2.4",
+    "mongoose": "^9.0.2"
+  }
+}
